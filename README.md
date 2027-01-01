@@ -90,7 +90,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 0.6** — minimal · rubric 0.45.0 · scored 2026-12-30
+**Kin Score 0.6** — minimal · rubric 0.47.0 · scored 2027-01-01
 
 | Facet | Score |
 |---|---|
@@ -140,6 +140,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Per Operation Cost Declared | na |
 | Ratelimit Headers Declared | na |
 | Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
 
 **Regulatory alignment 1.1** — Horizontal (data, software, accessibility, platform)
 
